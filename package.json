@@ -1,0 +1,1 @@
+{"name":"joke-reception-study","version":"1.0.0","description":"Questionnaire + analysis app for the LLM joke reception study (CS4145)","scripts":{"start":"node server.js"},"license":"MIT"}
